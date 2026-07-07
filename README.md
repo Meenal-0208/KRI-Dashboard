@@ -79,3 +79,7 @@ A record is flagged as a **threshold breach** whenever `Value > Threshold`.
   governance processes.
 - Ensure any data used complies with applicable internal data handling and
   confidentiality policies.
+<img width="1920" height="1080" alt="Screenshot (110)" src="https://github.com/user-attachments/assets/ff4f3ed8-3a56-4c30-a53d-50260ccb5b58" />
+<img width="1920" height="1080" alt="Screenshot (111)" src="https://github.com/user-attachments/assets/ea36bab3-6ed2-4709-bffb-e9c08db4e58e" />
+<img width="1920" height="1080" alt="Screenshot (112)" src="https://github.com/user-attachments/assets/f5a82efa-eee4-4d7e-b38a-584896598b50" />
+<img width="1920" height="1080" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/2284ee04-1a91-4717-bce9-d3a2c37e4976" />
