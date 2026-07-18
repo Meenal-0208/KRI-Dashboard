@@ -3,6 +3,9 @@
 A Streamlit dashboard for monitoring Key Risk Indicators (KRIs) across
 departments — with risk distribution views, trend analysis, and threshold
 breach detection.
+## 🌐 Live Demo
+**Try the live application here:**
+https://kri-dashboard-whram4cxdrbnhrcehpv8tu.streamlit.app/
 
 ## Features
 - **CSV upload** — upload any KRI dataset (or use built-in sample data)
